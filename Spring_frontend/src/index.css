@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+/* Hide scrollbar for Chrome, Safari, Opera */
+.hidescroll::-webkit-scrollbar {
+  display: none;
+}
+
+/* Hide scrollbar for Firefox */
+.hidescroll {
+  scrollbar-width: none;
+}
+
+/* Hide scrollbar for IE, Edge */
+.hidescroll {
+  -ms-overflow-style: none;
+}
